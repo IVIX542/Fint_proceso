@@ -1,0 +1,58 @@
+MANUAL DE USUARIO - FINT v1.0
+=================================
+
+1. INTRODUCCIÓN
+---------------
+Fint es una aplicación de finanzas personales diseñada para funcionar sin conexión a internet y sincronizar tus datos cuando recuperas la conectividad. Disponible en Web y Android.
+
+2. ACCESO Y SEGURIDAD
+---------------------
+- REGISTRO: Usa tu email y crea una contraseña segura.
+- LOGIN WEB: Puedes usar correo/contraseña o tu cuenta de Google.
+- LOGIN ANDROID: Usa correo/contraseña exclusivamente.
+- OFFLINE: Si no tienes internet, puedes entrar y ver tus datos guardados localmente.
+
+3. PANTALLA PRINCIPAL (DASHBOARD)
+---------------------------------
+- BALANCE TOTAL: Suma de todas tus cuentas.
+- BANCOS: Tus cuentas configuradas con sus saldos.
+- MOVIMIENTOS RECIENTES: Las últimas 5 transacciones.
+- ESTADO DE SINCRONIZACIÓN (Icono Nube):
+  * Verde: Todo sincronizado.
+  * Rojo: Sin conexión (datos guardados en el dispositivo).
+
+4. GESTIÓN DE TRANSACCIONES
+---------------------------
+CÓMO AGREGAR UN GASTO/INGRESO:
+1. Pulsa el botón "+" en la esquina inferior derecha (móvil) o "Agregar" (escritorio).
+2. Selecciona "Gasto" (Rojo) o "Ingreso" (Verde).
+3. Ingresa el monto.
+4. Escribe una descripción (ej: "Compra Mercadona").
+5. Elige una categoría (Alimentación, Transporte, etc.).
+6. Selección la cuenta bancaria de origen/destino.
+7. (Opcional) Toca el icono de cámara para adjuntar una foto del recibo.
+8. Pulsa "Guardar".
+
+CÓMO ELIMINAR:
+1. Ve a la sección "Transacciones".
+2. Busca el movimiento.
+3. Toca el icono de papelera.
+
+5. GESTIÓN DE BANCOS
+--------------------
+1. Ve a la sección "Bancos".
+2. Pulsa "Agregar Banco".
+3. Elige un nombre (ej: "BBVA", "Efectivo") y un color.
+4. Ingresa el saldo inicial.
+
+6. SINCRONIZACIÓN EN TIEMPO REAL
+--------------------------------
+- Si tienes Fint abierto en tu PC y en tu móvil a la vez, los cambios se reflejan AL INSTANTE.
+- No necesitas recargar la página.
+- Si pierdes la conexión, trabaja tranquilo. Fint sincronizará todo automáticamente cuando vuelvas a tener internet.
+
+7. SOPORTE TÉCNICO
+------------------
+Para problemas técnicos, contacta con soporte@fint.app
+Versión instalada: 1.0.0
+Tecnología: Web PWA / Capacitor Android

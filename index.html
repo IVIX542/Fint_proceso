@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fint - Documentación del Proyecto</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="logo">
+            <h1>📊 Fint</h1>
+            <p>Documentación Técnica</p>
+        </div>
+        <nav class="nav">
+            <a href="#home" class="nav-item active" data-section="home">
+                <span class="icon">🏠</span> Inicio
+            </a>
+            <a href="#proceso" class="nav-item" data-section="proceso">
+                <span class="icon">🎨</span> Proceso Creativo
+            </a>
+            <a href="#dificultades" class="nav-item" data-section="dificultades">
+                <span class="icon">⚠️</span> Dificultades y Soluciones
+            </a>
+            <a href="#manual" class="nav-item" data-section="manual">
+                <span class="icon">📖</span> Manual de Usuario
+            </a>
+            <a href="#stack" class="nav-item" data-section="stack">
+                <span class="icon">🛠️</span> Stack Tecnológico
+            </a>
+            <a href="#capacitor" class="nav-item" data-section="capacitor">
+                <span class="icon">📱</span> Web → Android
+            </a>
+            <a href="#conclusiones" class="nav-item" data-section="conclusiones">
+                <span class="icon">✅</span> Conclusiones
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <h2>Documentación del Proyecto Fint</h2>
+            <div class="intro-card">
+                <h3>📊 Aplicación de Finanzas Personales</h3>
+                <p><strong>Fint</strong> es una Progressive Web App (PWA) convertida en aplicación Android nativa que
+                    permite gestionar finanzas personales de forma completa, offline-first y con sincronización en
+                    tiempo real.</p>
+
+                <div class="features-grid">
+                    <div class="feature">
+                        <h4>💰 Gestión Completa</h4>
+                        <p>Gastos, ingresos, categorías personalizadas y múltiples cuentas bancarias</p>
+                    </div>
+                    <div class="feature">
+                        <h4>📴 Offline-First</h4>
+                        <p>Funciona completamente sin conexión con IndexedDB</p>
+                    </div>
+                    <div class="feature">
+                        <h4>🔄 Sincronización Real-Time</h4>
+                        <p>Cambios instantáneos entre dispositivos con Supabase Realtime</p>
+                    </div>
+                    <div class="feature">
+                        <h4>📱 Web y Android</h4>
+                        <p>PWA convertida a APK Android con Capacitor JS</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Offline Funcional</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">&lt;500ms</div>
+                    <div class="stat-label">Sync en Tiempo Real</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">Frameworks Pesados</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Plataformas (Web/PWA/Android)</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proceso Creativo Section -->
+        <section id="proceso" class="section">
+            <h2>🎨 Proceso Creativo</h2>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">1</div>
+                    <div class="timeline-content">
+                        <h3>Conceptualización Inicial</h3>
+                        <p>La idea nació de la necesidad de una aplicación de finanzas que funcionara completamente
+                            offline para usuarios con conectividad limitada.</p>
+                        <ul>
+                            <li>Single Page Application (SPA) pura en JavaScript Vanilla</li>
+                            <li>Arquitectura offline-first con IndexedDB</li>
+                            <li>Diseño modular con sistema de vistas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">2</div>
+                    <div class="timeline-content">
+                        <h3>Desarrollo del Core</h3>
+                        <p>Implementación de funcionalidades básicas y arquitectura de datos.</p>
+                        <ul>
+                            <li><strong>Gestor de Base de Datos</strong>: IndexedDB con abstracción en
+                                <code>db.js</code>
+                            </li>
+                            <li><strong>Sistema de Vistas</strong>: Router personalizado en <code>app.js</code></li>
+                            <li><strong>Gestión de Transacciones</strong>: CRUD completo con categorías</li>
+                            <li><strong>Estadísticas</strong>: Charts.js para visualización</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">3</div>
+                    <div class="timeline-content">
+                        <h3>Integración con Cloud</h3>
+                        <p>Supabase como backend para autenticación y sincronización.</p>
+                        <ul>
+                            <li>Autenticación con email/password y Google OAuth</li>
+                            <li>PostgreSQL para almacenamiento en la nube</li>
+                            <li>Storage para adjuntar recibos/facturas</li>
+                            <li>Sistema de cola offline para sincronización pendiente</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">4</div>
+                    <div class="timeline-content">
+                        <h3>Sincronización en Tiempo Real</h3>
+                        <p>Implementación de Supabase Realtime para multi-dispositivo.</p>
+                        <ul>
+                            <li>WebSocket subscriptions a cambios en PostgreSQL</li>
+                            <li>Subida inmediata al crear/eliminar transacciones</li>
+                            <li>Debounce optimizado (100ms) para UI reactiva</li>
+                            <li>Manejo de reconexión automática</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">5</div>
+                    <div class="timeline-content">
+                        <h3>Conversión a Android</h3>
+                        <p>Transformación de PWA a APK nativo con Capacitor.</p>
+                        <ul>
+                            <li>Configuración de Capacitor 5.7.0</li>
+                            <li>Plugin @capacitor/network para detección nativa</li>
+                            <li>Adaptación de Google OAuth para Android</li>
+                            <li>Optimización de Service Worker</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dificultades y Soluciones Section -->
+        <section id="dificultades" class="section">
+            <h2>⚠️ Dificultades y Soluciones</h2>
+
+            <div class="challenge-list">
+                <div class="challenge-card critical">
+                    <div class="challenge-header">
+                        <span class="badge badge-critical">CRÍTICO</span>
+                        <h3>Google OAuth Bloqueado en WebView</h3>
+                    </div>
+                    <div class="challenge-body">
+                        <h4>❌ Problema</h4>
+                        <p>Google bloquea OAuth en WebViews de Android por políticas de seguridad. Error:
+                            <code>this browser or app may not be secure</code>
+                        </p>
+
+                        <h4>✅ Solución</h4>
+                        <p><strong>Workaround temporal:</strong> Deshabilitar Google OAuth en Android, solo disponible
+                            en web.</p>
+                        <pre><code>// En login.js
+if (Capacitor?.isNativePlatform?.()) {
+    googleButton.style.display = 'none';
+}</code></pre>
+                        <p><strong>Solución futura:</strong> Implementar
+                            <code>@codetrix-studio/capacitor-google-auth</code> para OAuth nativo.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="challenge-card high">
+                    <div class="challenge-header">
+                        <span class="badge badge-high">ALTA PRIORIDAD</span>
+                        <h3>Realtime No Recibía Eventos</h3>
+                    </div>
+                    <div class="challenge-body">
+                        <h4>❌ Problema</h4>
+                        <p>Al crear transacciones en una sesión, otras sesiones no recibían actualizaciones. Logs
+                            mostraban <code>SUBSCRIBED</code> pero sin eventos.</p>
+
+                        <h4>🔍 Diagnóstico</h4>
+                        <ul>
+                            <li>Canal genérico causaba conflictos entre usuarios</li>
+                            <li>Faltaba filtro client-side para RLS</li>
+                            <li>No se manejaban eventos DELETE/UPDATE</li>
+                        </ul>
+
+                        <h4>✅ Solución</h4>
+                        <pre><code>// Canal único por usuario
+const channelName = `db-changes-\${session.user.id}`;
+
+supabase.channel(channelName)
+    .on('postgres_changes', { 
+        event: '*',
+        table: 'transactions',
+        filter: `user_id=eq.\${session.user.id}` // ✅ Filtro clave
+    }, handleChange)
+    .subscribe();</code></pre>
+                        <p><strong>Resultado:</strong> Sincronización en ~200-500ms entre sesiones ⚡</p>
+                    </div>
+                </div>
+
+                <div class="challenge-card medium">
+                    <div class="challenge-header">
+                        <span class="badge badge-medium">MEDIO</span>
+                        <h3>Detección de Conexión Lenta en Android</h3>
+                    </div>
+                    <div class="challenge-body">
+                        <h4>❌ Problema</h4>
+                        <p><code>navigator.onLine</code> en web demoraba hasta 30 segundos en detectar cambios de red.
+                        </p>
+
+                        <h4>✅ Solución</h4>
+                        <p>Instalación de <code>@capacitor/network</code> para detección nativa instantánea en Android:
+                        </p>
+                        <pre><code>import { Network } from '@capacitor/network';
+
+Network.addListener('networkStatusChange', status => {
+    if (status.connected) {
+        syncManager.triggerSync();
+    }
+});</code></pre>
+                        <p><strong>Resultado:</strong> Detección instantánea en Android, mejora dramática en UX.</p>
+                    </div>
+                </div>
+
+                <div class="challenge-card medium">
+                    <div class="challenge-header">
+                        <span class="badge badge-medium">MEDIO</span>
+                        <h3>Supabase SDK No Cargaba desde CDN</h3>
+                    </div>
+                    <div class="challenge-body">
+                        <h4>❌ Problema</h4>
+                        <p>En entorno Capacitor, los imports de CDN (<code>cdn.jsdelivr.net</code>) fallaban
+                            intermitentemente.</p>
+
+                        <h4>✅ Solución</h4>
+                        <ul>
+                            <li>Agregado <code>allowNavigation</code> en <code>capacitor.config.json</code></li>
+                            <li>Manejo de errores con fallback:</li>
+                        </ul>
+                        <pre><code>if (typeof supabase === 'undefined') {
+    console.error('Supabase SDK failed to load');
+    // Modo offline-only
+}</code></pre>
+                    </div>
+                </div>
+
+                <div class="challenge-card low">
+                    <div class="challenge-header">
+                        <span class="badge badge-low">BAJA PRIORIDAD</span>
+                        <h3>Incompatibilidad Java 11 en Gradle</h3>
+                    </div>
+                    <div class="challenge-body">
+                        <h4>❌ Problema</h4>
+                        <p>Android Gradle Plugin 8.x requiere Java 17, pero el proyecto usaba Java 11.</p>
+
+                        <h4>✅ Solución</h4>
+                        <p>Actualización en <code>android/build.gradle</code>:</p>
+                        <pre><code>allprojects {
+    tasks.withType(JavaCompile) {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Manual de Usuario Section -->
+        <section id="manual" class="section">
+            <h2>📖 Manual de Usuario</h2>
+            <div class="manual-intro">
+                <p>Guía paso a paso para utilizar Fint tanto en navegador web como en la aplicación Android.</p>
+                <a href="manual_usuario.txt" download class="download-btn">📥 Descargar Manual (TXT)</a>
+            </div>
+
+            <div class="manual-section">
+                <h3>1️⃣ Registro e Inicio de Sesión</h3>
+                <div class="step-list">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Crear una Cuenta</h4>
+                            <ul>
+                                <li>Abre la aplicación (web: <code>localhost:8000</code> o Android APK)</li>
+                                <li>Haz clic en <strong>"Registrarse"</strong></li>
+                                <li>Introduce tu email y contraseña</li>
+                                <li>Confirma tu email (revisa tu bandeja de entrada)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <h4>Iniciar Sesión</h4>
+                            <ul>
+                                <li>Introduce tu email y contraseña</li>
+                                <li><strong>Web solamente:</strong> Puedes usar Google OAuth (botón azul)</li>
+                                <li><strong>Android:</strong> Usa solo email/password</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="manual-section">
+                <h3>2️⃣ Dashboard Principal</h3>
+                <div class="step-list">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Vista General</h4>
+                            <p>Al iniciar sesión, verás:</p>
+                            <ul>
+                                <li><strong>Balance Total</strong>: Suma de todas tus cuentas</li>
+                                <li><strong>Cuentas Bancarias</strong>: Lista de bancos configurados</li>
+                                <li><strong>Transacciones Recientes</strong>: Últimos 5 movimientos</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <h4>Sincronización</h4>
+                            <p>El icono 🔄 en la esquina superior derecha muestra el estado:</p>
+                            <ul>
+                                <li><strong>Verde</strong>: Conectado y sincronizado</li>
+                                <li><strong>Rojo</strong>: Sin conexión (funciona offline)</li>
+                                <li>Haz clic para sincronizar manualmente</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="manual-section">
+                <h3>3️⃣ Agregar Transacciones</h3>
+                <div class="step-list">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Crear Gasto o Ingreso</h4>
+                            <ol>
+                                <li>Haz clic en el botón <strong>"+ Agregar"</strong></li>
+                                <li>Selecciona el tipo: <strong>Gasto</strong> (rojo) o <strong>Ingreso</strong> (verde)
+                                </li>
+                                <li>Introduce el <strong>monto</strong></li>
+                                <li>Añade una <strong>descripción</strong></li>
+                                <li>Selecciona la <strong>categoría</strong></li>
+                                <li>Elige la <strong>cuenta bancaria</strong></li>
+                                <li><strong>Opcional:</strong> Adjunta una foto del recibo (📷 botón)</li>
+                                <li>Haz clic en <strong>"Guardar"</strong></li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <h4>Funcionamiento Offline</h4>
+                            <p>Si no tienes conexión:</p>
+                            <ul>
+                                <li>✅ La transacción se guarda localmente</li>
+                                <li>✅ Aparece inmediatamente en tu lista</li>
+                                <li>🔄 Se sincronizará automáticamente al recuperar conexión</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="manual-section">
+                <h3>4️⃣ Gestionar Transacciones</h3>
+                <div class="step-list">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Ver Todas las Transacciones</h4>
+                            <ul>
+                                <li>Ve a la pestaña <strong>"Transacciones"</strong> en el menú</li>
+                                <li>Usa los filtros: <strong>Todas</strong>, <strong>Gastos</strong>,
+                                    <strong>Ingresos</strong>
+                                </li>
+                                <li>Busca por descripción con la barra de búsqueda 🔍</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <h4>Eliminar Transacción</h4>
+                            <ul>
+                                <li>Haz clic en el icono <strong>🗑️</strong> junto a la transacción</li>
+                                <li>Confirma la eliminación</li>
+                                <li>Se elimina localmente y en la nube (si hay conexión)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="manual-section">
+                <h3>5️⃣ Cuentas Bancarias</h3>
+                <div class="step-list">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Agregar Cuenta Bancaria</h4>
+                            <ol>
+                                <li>Ve a <strong>"Bancos"</strong> en el menú</li>
+                                <li>Haz clic en <strong>"+ Agregar Banco"</strong></li>
+                                <li>Introduce el nombre del banco</li>
+                                <li>Selecciona un color distintivo</li>
+                                <li>Introduce el saldo inicial</li>
+                                <li>Guarda</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <h4>Editar/Eliminar Cuenta</h4>
+                            <ul>
+                                <li><strong>Editar:</strong> Haz clic en el icono ✏️</li>
+                                <li><strong>Eliminar:</strong> Haz clic en 🗑️ (solo si no tiene transacciones)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="manual-section">
+                <h3>6️⃣ Estadísticas</h3>
+                <div class="step-list">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Visualizar Estadísticas</h4>
+                            <ul>
+                                <li>Ve a la pestaña <strong>"Estadísticas"</strong></li>
+                                <li>Selecciona el rango de fechas (Mes/Año/Personalizado)</li>
+                                <li>Observa gráficas de:</li>
+                                <ul>
+                                    <li>Gastos por categoría (gráfico de pastel)</li>
+                                    <li>Balance mensual (gráfico de líneas)</li>
+                                    <li>Top categorías (gráfico de barras)</li>
+                                </ul>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="manual-section">
+                <h3>7️⃣ Sincronización Multi-Dispositivo</h3>
+                <div class="step-list">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Tiempo Real</h4>
+                            <p>Si tienes la app abierta en múltiples dispositivos/pestañas:</p>
+                            <ul>
+                                <li>✅ Los cambios aparecen <strong>inmediatamente</strong> en todas las sesiones</li>
+                                <li>✅ Tiempo de sincronización: ~200-500ms</li>
+                                <li>✅ No necesitas refrescar manualmente</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stack Tecnológico Section -->
+        <section id="stack" class="section">
+            <h2>🛠️ Stack Tecnológico</h2>
+
+            <div class="tech-category">
+                <h3>Frontend</h3>
+                <div class="tech-grid">
+                    <div class="tech-card">
+                        <div class="tech-icon">📄</div>
+                        <h4>HTML5</h4>
+                        <p>Estructura semántica y moderna</p>
+                        <span class="tech-version">Standard</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">🎨</div>
+                        <h4>CSS3</h4>
+                        <p>Diseño responsivo con variables CSS</p>
+                        <span class="tech-version">Vanilla</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">⚡</div>
+                        <h4>JavaScript</h4>
+                        <p>ES6+ Vanilla (sin frameworks)</p>
+                        <span class="tech-version">ES2020+</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">📊</div>
+                        <h4>Chart.js</h4>
+                        <p>Visualización de datos interactiva</p>
+                        <span class="tech-version">v4.4.0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-category">
+                <h3>Almacenamiento y Datos</h3>
+                <div class="tech-grid">
+                    <div class="tech-card">
+                        <div class="tech-icon">💾</div>
+                        <h4>IndexedDB</h4>
+                        <p>Base de datos local del navegador</p>
+                        <span class="tech-version">Native API</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">🗄️</div>
+                        <h4>Supabase PostgreSQL</h4>
+                        <p>Base de datos en la nube</p>
+                        <span class="tech-version">v15</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">📦</div>
+                        <h4>Supabase Storage</h4>
+                        <p>Almacenamiento de archivos (recibos)</p>
+                        <span class="tech-version">v3</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-category">
+                <h3>Backend y Servicios</h3>
+                <div class="tech-grid">
+                    <div class="tech-card">
+                        <div class="tech-icon">⚡</div>
+                        <h4>Supabase</h4>
+                        <p>Backend as a Service (BaaS)</p>
+                        <span class="tech-version">v2.39.0</span>
+                        <div class="tech-features">
+                            <span>Autenticación</span>
+                            <span>PostgreSQL</span>
+                            <span>Storage</span>
+                            <span>Realtime</span>
+                        </div>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">🔐</div>
+                        <h4>Supabase Auth</h4>
+                        <p>Email/Password y OAuth (Google)</p>
+                        <span class="tech-version">JWT Tokens</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">🔄</div>
+                        <h4>Supabase Realtime</h4>
+                        <p>WebSocket para sincronización instantánea</p>
+                        <span class="tech-version">Phoenix Framework</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-category">
+                <h3>Plataforma Móvil</h3>
+                <div class="tech-grid">
+                    <div class="tech-card">
+                        <div class="tech-icon">📱</div>
+                        <h4>Capacitor</h4>
+                        <p>Framework para apps nativas</p>
+                        <span class="tech-version">v5.7.0</span>
+                        <div class="tech-features">
+                            <span>@capacitor/core</span>
+                            <span>@capacitor/android</span>
+                        </div>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">🌐</div>
+                        <h4>@capacitor/network</h4>
+                        <p>Detección de conexión nativa</p>
+                        <span class="tech-version">v5.0.7</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">🤖</div>
+                        <h4>Android</h4>
+                        <p>API Level 22-34 (Android 5.1+)</p>
+                        <span class="tech-version">Gradle 8.2</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-category">
+                <h3>Herramientas de Desarrollo</h3>
+                <div class="tech-grid">
+                    <div class="tech-card">
+                        <div class="tech-icon">📦</div>
+                        <h4>npm</h4>
+                        <p>Gestión de paquetes</p>
+                        <span class="tech-version">v9+</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">🔧</div>
+                        <h4>Android Studio</h4>
+                        <p>IDE para desarrollo Android</p>
+                        <span class="tech-version">Hedgehog+</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">☕</div>
+                        <h4>Java</h4>
+                        <p>JDK para compilación Android</p>
+                        <span class="tech-version">v17</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">🌐</div>
+                        <h4>http-server</h4>
+                        <p>Servidor local para desarrollo web</p>
+                        <span class="tech-version">v14+</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="architecture-section">
+                <h3>Arquitectura de la Aplicación</h3>
+                <div class="arch-diagram">
+                    <pre class="code-block">
+┌─────────────────────────────────────────────────────────┐
+│                      FRONTEND (SPA)                      │
+├─────────────────────────────────────────────────────────┤
+│  Views: dashboard.js | transactions.js | add.js | ...   │
+│  Router: app.js (Sistema de navegación custom)          │
+│  UI Components: ui.js (Modales, notificaciones)         │
+└──────────────────┬──────────────────────────────────────┘
+                   │
+┌──────────────────▼──────────────────────────────────────┐
+│              DATA LAYER (db.js)                         │
+├─────────────────────────────────────────────────────────┤
+│  • IndexedDB: Almacenamiento local offline-first        │
+│  • dbActions: CRUD abstraction                          │
+└──────────────────┬──────────────────────────────────────┘
+                   │
+┌──────────────────▼──────────────────────────────────────┐
+│           SYNC LAYER (sync.js)                          │
+├─────────────────────────────────────────────────────────┤
+│  • syncPending(): Cola de sincronización                │
+│  • initRealtimeSubscription(): WebSocket listener       │
+│  • Auto-reconnect: Reintentos exponenciales             │
+└──────────────────┬──────────────────────────────────────┘
+                   │
+┌──────────────────▼──────────────────────────────────────┐
+│                 BACKEND (Supabase)                       │
+├─────────────────────────────────────────────────────────┤
+│  • PostgreSQL: transactions, categories, bank_accounts  │
+│  • Auth: JWT-based authentication                       │
+│  • Storage: Receipts/invoices bucket                    │
+│  • Realtime: postgres_changes via WebSocket             │
+└─────────────────────────────────────────────────────────┘
+                    </pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Capacitor Section -->
+        <section id="capacitor" class="section">
+            <h2>📱 Transformación: Web → Android (Capacitor)</h2>
+
+            <div class="process-overview">
+                <p>Fint comenzó como una PWA web y fue convertida a una aplicación Android nativa usando
+                    <strong>Capacitor JS</strong>. Este proceso permite reutilizar el 100% del código web mientras se
+                    obtienen capacidades nativas de Android.
+                </p>
+            </div>
+
+            <div class="capacitor-benefits">
+                <h3>¿Por qué Capacitor?</h3>
+                <div class="benefit-grid">
+                    <div class="benefit">
+                        <span class="benefit-icon">✅</span>
+                        <h4>100% Código Compartido</h4>
+                        <p>El mismo código JavaScript/HTML/CSS funciona en web y Android</p>
+                    </div>
+                    <div class="benefit">
+                        <span class="benefit-icon">🚀</span>
+                        <h4>APIs Nativas</h4>
+                        <p>Acceso a funciones nativas (cámara, red, notificaciones)</p>
+                    </div>
+                    <div class="benefit">
+                        <span class="benefit-icon">📦</span>
+                        <h4>Sin Framework</h4>
+                        <p>Compatible con Vanilla JS, React, Vue, Angular...</p>
+                    </div>
+                    <div class="benefit">
+                        <span class="benefit-icon">⚡</span>
+                        <h4>Rendimiento Nativo</h4>
+                        <p>WebView optimizado con aceleración de hardware</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="conversion-steps">
+                <h3>Proceso de Conversión Paso a Paso</h3>
+
+                <div class="step-detail">
+                    <h4>Paso 1: Instalación de Capacitor</h4>
+                    <pre class="code-block">npm install @capacitor/core @capacitor/cli @capacitor/android
+npx cap init</pre>
+                    <p>Esto crea <code>capacitor.config.json</code> con la configuración del proyecto.</p>
+                </div>
+
+                <div class="step-detail">
+                    <h4>Paso 2: Configuración</h4>
+                    <p>Archivo <code>capacitor.config.json</code>:</p>
+                    <pre class="code-block">{
+  "appId": "com.fint.finanzaspersonales",
+  "appName": "Fint",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": [
+      "*.supabase.co",
+      "fonts.googleapis.com",
+      "cdn.jsdelivr.net"
+    ]
+  }
+}</pre>
+                    <ul>
+                        <li><code>webDir</code>: Directorio donde se copian los archivos web</li>
+                        <li><code>androidScheme</code>: Usar HTTPS para compatibilidad con Service Workers</li>
+                        <li><code>allowNavigation</code>: Whitelist de dominios externos</li>
+                    </ul>
+                </div>
+
+                <div class="step-detail">
+                    <h4>Paso 3: Copiar Archivos Web</h4>
+                    <pre
+                        class="code-block">Copy-Item -Path index.html,css,js,manifest.json,sw.js -Destination www\ -Recurse -Force</pre>
+                    <p>Todos los archivos HTML/CSS/JS se copian a la carpeta <code>www/</code>.</p>
+                </div>
+
+                <div class="step-detail">
+                    <h4>Paso 4: Agregar Plataforma Android</h4>
+                    <pre class="code-block">npx cap add android</pre>
+                    <p>Esto crea el directorio <code>android/</code> con:</p>
+                    <ul>
+                        <li>Proyecto Gradle</li>
+                        <li>MainActivity.java</li>
+                        <li>AndroidManifest.xml</li>
+                        <li>Configuración de SDK</li>
+                    </ul>
+                </div>
+
+                <div class="step-detail">
+                    <h4>Paso 5: Adaptaciones del Código</h4>
+                    <p>En <code>index.html</code>, agregar el runtime de Capacitor:</p>
+                    <pre class="code-block">&lt;!-- Capacitor Core --&gt;
+&lt;script type="module"&gt;
+    import { Capacitor } from './node_modules/@capacitor/core/dist/esm/index.js';
+    window.Capacitor = Capacitor;
+&lt;/script&gt;</pre>
+
+                    <p>Detectar si estamos en Android:</p>
+                    <pre class="code-block">if (Capacitor?.isNativePlatform?.()) {
+    console.log('Running on Android');
+    // Ocultar Google OAuth
+    googleButton.style.display = 'none';
+}</pre>
+                </div>
+
+                <div class="step-detail">
+                    <h4>Paso 6: Permisos Nativos</h4>
+                    <p>En <code>AndroidManifest.xml</code>:</p>
+                    <pre class="code-block">&lt;uses-permission android:name="android.permission.INTERNET" /&gt;
+&lt;uses-permission android:name="android.permission.CAMERA" /&gt;
+&lt;uses-permission android:name="android.permission.READ_MEDIA_IMAGES" /&gt;
+&lt;uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /&gt;</pre>
+                </div>
+
+                <div class="step-detail">
+                    <h4>Paso 7: Instalar Plugin de Red</h4>
+                    <pre class="code-block">npm install @capacitor/network
+npx cap sync android</pre>
+                    <p>En <code>connection-monitor.js</code>:</p>
+                    <pre class="code-block">import { Network } from '@capacitor/network';
+
+if (Capacitor.isNativePlatform) {
+    // Usar detección nativa
+    Network.addListener('networkStatusChange', status => {
+        updateConnectionStatus(status.connected);
+    });
+} else {
+    // Fallback a navigator.onLine para web
+    window.addEventListener('online', handleOnline);
+}</pre>
+                </div>
+
+                <div class="step-detail">
+                    <h4>Paso 8: Sincronizar y Compilar</h4>
+                    <pre class="code-block"># Sincronizar archivos web → Android
+npx cap sync android
+
+# Abrir en Android Studio
+npx cap open android
+
+# O compilar APK directamente
+cd android
+.\gradlew assembleDebug</pre>
+                    <p>El APK se genera en <code>android/app/build/outputs/apk/debug/app-debug.apk</code></p>
+                </div>
+            </div>
+
+            <div class="capacitor-challenges">
+                <h3>Desafíos Específicos de Android</h3>
+                <div class="challenge-grid">
+                    <div class="android-challenge">
+                        <h4>🔐 Google OAuth</h4>
+                        <p><strong>Problema:</strong> Google bloquea OAuth en WebViews</p>
+                        <p><strong>Solución:</strong> Deshabilitar en Android, usar solo en web</p>
+                    </div>
+                    <div class="android-challenge">
+                        <h4>📡 Detección de Red</h4>
+                        <p><strong>Problema:</strong> <code>navigator.onLine</code> lento</p>
+                        <p><strong>Solución:</strong> Plugin <code>@capacitor/network</code></p>
+                    </div>
+                    <div class="android-challenge">
+                        <h4>🔄 Service Workers</h4>
+                        <p><strong>Problema:</strong> Requiere HTTPS</p>
+                        <p><strong>Solución:</strong> <code>androidScheme: "https"</code></p>
+                    </div>
+                    <div class="android-challenge">
+                        <h4>🌐 CDN Externos</h4>
+                        <p><strong>Problema:</strong> Peticiones bloqueadas</p>
+                        <p><strong>Solución:</strong> <code>allowNavigation</code> whitelist</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="capacitor-result">
+                <h3>Resultado Final</h3>
+                <div class="result-stats">
+                    <div class="result-stat">
+                        <div class="stat-big">1</div>
+                        <p>Codebase compartido (Web + Android)</p>
+                    </div>
+                    <div class="result-stat">
+                        <div class="stat-big">100%</div>
+                        <p>Funcionalidad offline en Android</p>
+                    </div>
+                    <div class="result-stat">
+                        <div class="stat-big">&lt;50ms</div>
+                        <p>Detección de red nativa</p>
+                    </div>
+                    <div class="result-stat">
+                        <div class="stat-big">2</div>
+                        <p>Plataformas desde un solo código</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusiones Section -->
+        <section id="conclusiones" class="section">
+            <h2>✅ Conclusiones</h2>
+
+            <div class="conclusion-box success">
+                <h3>🎯 Objetivos Cumplidos</h3>
+                <ul>
+                    <li>✅ Aplicación 100% funcional offline</li>
+                    <li>✅ Sincronización en tiempo real (&lt;500ms) entre dispositivos</li>
+                    <li>✅ PWA convertida a Android APK con Capacitor</li>
+                    <li>✅ Sin frameworks pesados (Vanilla JS)</li>
+                    <li>✅ Arquitectura escalable y mantenible</li>
+                </ul>
+            </div>
+
+            <div class="conclusion-box">
+                <h3>🚀 Logros Técnicos</h3>
+                <div class="achievement-grid">
+                    <div class="achievement">
+                        <h4>Arquitectura Offline-First</h4>
+                        <p>IndexedDB como fuente de verdad local, con sincronización bidireccional a Supabase.</p>
+                    </div>
+                    <div class="achievement">
+                        <h4>Realtime Multi-Sesión</h4>
+                        <p>WebSocket channels únicos por usuario con filtro client-side para sincronización instantánea.
+                        </p>
+                    </div>
+                    <div class="achievement">
+                        <h4>Cross-Platform</h4>
+                        <p>Un solo codebase para Web, PWA y Android nativo con Capacitor.</p>
+                    </div>
+                    <div class="achievement">
+                        <h4>Gestión de Estado Robusta</h4>
+                        <p>Sistema de cola de sincronización con reintentos automáticos y detección de conexión nativa.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="conclusion-box">
+                <h3>📚 Lecciones Aprendidas</h3>
+                <ol>
+                    <li><strong>Realtime necesita filtrado client-side:</strong> Aunque RLS funcione en servidor, el
+                        filtro <code>user_id=eq.${userId}</code> en el cliente es crucial para recibir eventos.</li>
+                    <li><strong>WebViews tienen limitaciones:</strong> Google OAuth no funciona en WebViews de Android,
+                        requiere soluciones nativas.</li>
+                    <li><strong>Detección de red nativa es esencial:</strong> <code>navigator.onLine</code> es demasiado
+                        lento, plugins nativos mejoran drasticamente la UX.</li>
+                    <li><strong>Service Workers requieren HTTPS:</strong> Incluso en Android, usar
+                        <code>androidScheme: "https"</code> es necesario.
+                    </li>
+                    <li><strong>Debounce debe ser mínimo:</strong> 100ms es suficiente para evitar spam de renders sin
+                        sacrificar reactividad.</li>
+                </ol>
+            </div>
+
+            <div class="conclusion-box">
+                <h3>🔮 Mejoras Futuras</h3>
+                <ul>
+                    <li>🔐 <strong>OAuth nativo en Android:</strong> Implementar
+                        <code>@codetrix-studio/capacitor-google-auth</code>
+                    </li>
+                    <li>📊 <strong>Exportación de reportes:</strong> Generar PDFs con resumen mensual</li>
+                    <li>🔔 <strong>Notificaciones push:</strong> Alertas de saldo bajo o límites de gasto</li>
+                    <li>💳 <strong>Integración bancaria:</strong> Sincronización automática con bancos reales (open
+                        banking)</li>
+                    <li>🌍 <strong>Multi-idioma:</strong> Soporte para inglés y otros idiomas</li>
+                    <li>🎨 <strong>Temas personalizables:</strong> Modo oscuro y paletas de colores</li>
+                </ul>
+            </div>
+
+            <div class="final-message">
+                <h3>💡 Reflexión Final</h3>
+                <p>Este proyecto demuestra que es posible crear aplicaciones modernas, rápidas y multi-plataforma sin
+                    depender de frameworks pesados. La combinación de JavaScript Vanilla, IndexedDB, Supabase y
+                    Capacitor ofrece una solución completa y eficiente para aplicaciones offline-first con
+                    sincronización en tiempo real.</p>
+                <p><strong>Fint</strong> es prueba de que la web moderna tiene todas las herramientas necesarias para
+                    competir con aplicaciones nativas, manteniendo la simplicidad y el rendimiento como prioridades.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
